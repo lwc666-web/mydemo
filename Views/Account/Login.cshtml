@@ -1,0 +1,22 @@
+@model DapperCrudDemo.ViewModels.LoginViewModel
+@{
+    ViewData["Title"] = "登录";
+}
+
+<div class="card login-card">
+    <h2>用户登录</h2>
+    <p class="hint">默认账号：admin / 123456</p>
+    <form asp-action="Login" method="post" class="form-grid">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <label asp-for="Username">用户名</label>
+        <input asp-for="Username" />
+        <span asp-validation-for="Username" class="text-danger"></span>
+
+        <label asp-for="Password">密码</label>
+        <input asp-for="Password" />
+        <span asp-validation-for="Password" class="text-danger"></span>
+
+        <button type="submit">登录</button>
+    </form>
+</div>
