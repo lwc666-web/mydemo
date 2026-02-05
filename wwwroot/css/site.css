@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #1e293b;
+}
+
+.header {
+    background: #1d4ed8;
+    color: #fff;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container {
+    max-width: 960px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 8px 24px rgba(30, 41, 59, 0.08);
+}
+
+.login-card {
+    max-width: 420px;
+    margin: 30px auto;
+}
+
+.hint {
+    color: #64748b;
+    margin-bottom: 12px;
+}
+
+.form-grid {
+    display: grid;
+    gap: 10px;
+}
+
+input, textarea, button {
+    font-size: 14px;
+    padding: 9px 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+}
+
+button, .btn {
+    border: none;
+    background: #2563eb;
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.btn.secondary {
+    background: #475569;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 10px;
+    text-align: left;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.link-btn {
+    background: none;
+    border: none;
+    color: #dc2626;
+    padding: 0;
+}
+
+.user-panel {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.text-danger {
+    color: #dc2626;
+}

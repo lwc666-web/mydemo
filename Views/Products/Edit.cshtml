@@ -1,0 +1,9 @@
+@model DapperCrudDemo.Models.Product
+@{
+    ViewData["Title"] = "编辑商品";
+}
+
+<div class="card">
+    <h2>编辑商品 #@Model.Id</h2>
+    <partial name="_ProductForm" model="Model" />
+</div>
